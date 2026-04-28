@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AssignmentTwoWeatherApi</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="register_text">
+        <![CDATA[<u>Don\'t have an account? Click here to Register</u>]]>
+    </string>
+    <string name="login_text">
+        <![CDATA[<u>Already have an account? Click here to Login</u>]]>
+    </string>
+</resources>
